@@ -5,3 +5,5 @@ feeder/feeder.log
 feeder/.lock
 # Adam's timeline, re-made every 10 minutes.
 wallpaper/feed/
+# Promo clips show other people's posts from Adam's timeline: never commit them.
+promo/
